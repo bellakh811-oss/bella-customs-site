@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="معرض BELLA CUSTOMS لتصميم خامات ليفري مركبات FiveM، تصفح الأعمال والأسعار وجهّز طلبك."><link rel="icon" href="favicon.svg"><title>BELLA CUSTOMS | معرض الليفري</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;scroll-behavior:smooth}body{margin:0;background:#100e12;color:#f7f2f4;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+button,a{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible{outline:3px solid #f58599;outline-offset:4px}
+.wrap{width:min(1180px,calc(100% - 48px));margin:auto}.top{border-top:4px solid #c8102e;border-bottom:1px solid #39252e;background:#151116}
+nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:78px}.brand{display:flex;align-items:center;gap:12px;direction:ltr;font-weight:850;letter-spacing:1.5px}.brand img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:1px solid #6b2636}.navlinks{display:flex;gap:22px;align-items:center;font-size:14px;color:#c9bec4}.cta{display:inline-flex;align-items:center;justify-content:center;background:#bc1230;border:1px solid #e73a57;border-radius:9px;color:white;padding:11px 20px;font-weight:700}.cta:hover{background:#d51a3b}
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 18% 45%,#4b1123 0%,#21121b 35%,#131015 72%);border-bottom:1px solid #43212f}
+.hero:before{content:"";position:absolute;inset:0;opacity:.14;background:repeating-linear-gradient(135deg,transparent 0 20px,#a03954 21px 22px,transparent 23px 45px);pointer-events:none}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.35fr .8fr;align-items:center;gap:32px;min-height:390px;padding:45px 0}
+.eyebrow{font-size:12px;letter-spacing:2.4px;color:#fa728b;font-weight:800;direction:ltr;display:inline-block}
+h1{font-size:clamp(36px,5vw,70px);line-height:1.22;margin:14px 0 12px;letter-spacing:-2px}h1 span{color:#ef4967}
+.intro{font-size:clamp(16px,2vw,20px);line-height:1.85;color:#d2c2cb;max-width:620px;margin:0 0 23px}
+.hero-logo{justify-self:center;width:min(300px,100%);aspect-ratio:1;object-fit:cover;border-radius:50%;border:2px solid #79243a;box-shadow:0 0 0 9px #391521,0 0 65px #9c123d55}
+.section{padding:42px 0 56px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+h2{font-size:30px;margin:3px 0 0} .sub{color:#b9adb5;margin:6px 0 0;line-height:1.7;font-size:15px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}.filter,.secondary{border:1px solid #51313e;background:#211920;color:#e4d7dd;border-radius:8px;padding:9px 15px}.filter.active,.filter:hover{background:#501727;border-color:#b5314d;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.card{overflow:hidden;border:1px solid #462835;border-radius:17px;background:#1b151c;box-shadow:0 12px 35px #0003;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-3px);border-color:#a53650}.card[hidden]{display:none}
+.preview{display:block;width:100%;height:250px;padding:16px;border:0;border-bottom:2px solid #a60c2e;background:radial-gradient(ellipse at center,#392632,#211923 75%);position:relative;overflow:hidden}
+.preview img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 8px 13px #0005)}.badge{position:absolute;top:12px;right:12px;border-radius:20px;background:#171018e8;border:1px solid #703349;padding:5px 11px;font-size:12px;color:#ffc0cf}
+.card[data-project="massacro"] .preview{background:#efebed}
+.card[data-project="massacro"] .preview img{filter:none}
+.card-body{padding:20px 22px}.card-title{font-size:25px;font-weight:800;margin:0;direction:ltr;text-align:right}.meta{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.tag{font-size:12px;padding:4px 9px;border:1px solid #563342;border-radius:20px;color:#e5bcc9}.card p{color:#bfb0ba;line-height:1.7;margin:8px 0 15px}.secondary{font-weight:650}.secondary:hover{border-color:#d14a65}
+.note{margin-top:25px;border-right:3px solid #b82142;background:#20151d;padding:14px 18px;border-radius:8px;color:#c9b9c3;line-height:1.7;font-size:14px}
+footer{border-top:1px solid #35242d;padding:23px 0;color:#ab9da5;font-size:13px}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+dialog{width:min(870px,calc(100% - 24px));max-height:90vh;border:1px solid #6d3549;border-radius:16px;background:#1a141b;color:#f4eaf0;padding:20px;overflow:auto}dialog::backdrop{background:#080609d9;backdrop-filter:blur(4px)}
+.modal-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.modal-head h2{font-size:23px;direction:ltr}.modal-img{width:100%;max-height:58vh;object-fit:contain;background:#efebed;border-radius:9px;margin:16px 0}.tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs button.active{border-color:#e75170;background:#501727}
+@media(max-width:680px){.wrap{width:calc(100% - 28px)}.navlinks a:not(.cta){display:none}.brand{font-size:13px}.brand img{width:36px;height:36px}.hero-inner{grid-template-columns:1fr;gap:20px;padding:28px 0}.hero-logo{grid-row:1;width:135px}.grid{grid-template-columns:1fr}.preview{height:205px}.section{padding:28px 0}.cta{padding:9px 12px}h1{letter-spacing:-1px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.site-section{padding:56px 0;border-top:1px solid #35242d;scroll-margin-top:20px}
+.site-section h2{margin:6px 0 12px}.site-section p{line-height:1.8;color:#c7b8c1}
+.info-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.info-box{background:#1c151c;border:1px solid #492b39;border-radius:16px;padding:22px}
+.info-box h3{margin:0 0 8px}.price{color:#ff8299;font-size:27px;font-weight:800;direction:ltr;display:inline-block}
+.order-layout{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.order-form{display:grid;gap:14px}.order-form label{display:grid;gap:7px;color:#e2d4db;font-weight:600}
+.order-form input,.order-form select,.order-form textarea,.brief{width:100%;border:1px solid #633449;border-radius:9px;background:#151016;color:#f7edf2;padding:11px;font:inherit}
+.order-form textarea,.brief{resize:vertical;min-height:95px}.brief{min-height:165px;line-height:1.7}
+.order-form input:focus,.order-form select:focus,.order-form textarea:focus{outline:2px solid #ef6682;outline-offset:2px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.status{min-height:24px;color:#f7a4b5}
+.faq details{background:#1c151c;border:1px solid #492b39;border-radius:10px;padding:15px 18px;margin:10px 0}
+.faq summary{cursor:pointer;font-weight:700}.faq details p{margin:8px 0 0}
+.navlinks{flex-wrap:wrap}.search-wrap{margin:0 0 18px;display:flex;gap:10px;align-items:center}
+.search-wrap input{background:#1b151c;border:1px solid #51313e;color:#fff;border-radius:9px;padding:10px 14px;font:inherit;width:min(360px,100%)}
+.empty{color:#c9b9c3}.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:760px){.info-grid,.order-layout{grid-template-columns:1fr}.site-section{padding:32px 0}.navlinks{gap:8px}.navlinks a:not(.cta){display:none}}
+@media(max-width:760px){
+  nav.wrap{flex-wrap:wrap;padding:12px 0;gap:10px}
+  .navlinks{width:100%;justify-content:space-between}
+  .navlinks a:not(.cta){display:inline-block;font-size:13px}
+}
+button:disabled{opacity:.55;cursor:not-allowed}</style></head><body>
+<header class="top"><nav class="wrap"><a class="brand" href="#"><img src="03d834fb09f6503965c0.png" alt="">BELLA CUSTOMS</a>
+<div class="navlinks"><a href="#gallery">المعرض</a><a href="#prices">الأسعار</a><a href="#order">الطلبات</a><a href="#faq">الأسئلة</a><a class="cta" href="#order">اطلب تصميمًا</a></div></nav></header>
+<section class="hero"><div class="wrap hero-inner"><div><span class="eyebrow">FIVEM / LIVERY STUDIO</span>
+<h1>معرض تصاميم <span>Bella</span></h1><p class="intro">تصفّح خامات الليفري ومعايناتها لمركبات FiveM. لكل تصميم ألوانه وتفاصيله الخاصة.</p><a class="cta" href="#gallery">استعرض الأعمال ↓</a></div>
+<img class="hero-logo" src="03d834fb09f6503965c0.png" alt="شعار Bella"></div></section>
+<main class="wrap section" id="gallery"><div class="section-head"><div><span class="eyebrow">PROJECT GALLERY</span><h2>أعمال الاستوديو</h2><p class="sub" id="count" aria-live="polite">مشروعان في المعرض</p></div>
+<div class="filters" aria-label="تصفية المشاريع"><button class="filter active" data-filter="all" aria-pressed="true">الكل</button><button class="filter" data-filter="senna" aria-pressed="false">Senna</button><button class="filter" data-filter="massacro" aria-pressed="false">Massacro</button></div></div>
+<div class="search-wrap"><input id="projectSearch" type="search" placeholder="ابحث باسم المركبة" aria-label="البحث في المعرض"></div><div class="grid">
+<article class="card" data-project="senna"><button class="preview" data-open="senna" aria-label="عرض تفاصيل McLaren Senna"><img src="9f66c8e0fba82ecc083d.png" alt="خامة Senna البيضاء بخطوط حمراء"><span class="badge">خامة ليفري</span></button>
+<div class="card-body"><h3 class="card-title">McLaren Senna</h3><div class="meta"><span class="tag">FiveM</span><span class="tag">أحمر / أبيض</span></div><p>خطوط حمراء بطابع سباق على خلفية بيضاء، مع معاينة توزيع الخامة.</p><button class="secondary" data-open="senna">عرض التفاصيل ←</button></div></article>
+<article class="card" data-project="massacro"><button class="preview" data-open="massacro" aria-label="عرض تفاصيل Massacro"><img src="2629cc7ff754f93c81f2.png" alt="معاينة جانبية لتوزيع تصميم Bella x VYLE"><span class="badge">معاينة جانبية</span></button>
+<div class="card-body"><h3 class="card-title">Massacro</h3><div class="meta"><span class="tag">Bella × VYLE</span><span class="tag">عنابي / أبيض</span></div><p>توزيع جانبي يحمل توقيع Bella × VYLE مع ملف خامة للمعاينة.</p><button class="secondary" data-open="massacro">عرض التفاصيل ←</button></div></article>
+</div>
+<div class="note">الصور المعروضة معاينات للخامات وتوزيعها. لطلب تصميم مخصص، افتح تذكرة في Discord وأرسل اسم المركبة والألوان المطلوبة.</div>
+<p class="empty" id="emptySearch" hidden>لا توجد مشاريع مطابقة.</p></main>
+<section class="site-section" id="prices"><div class="wrap">
+<span class="eyebrow">STUDIO PRICING</span><h2>أسعار الليفري</h2>
+<p>الأسعار المبدئية بالدولار. يُحدد السعر النهائي بعد مراجعة التفاصيل.</p>
+<div class="info-grid">
+<article class="info-box"><h3>تصميم من القوالب</h3><span class="price">$8</span><p>تصميم باستخدام قالب متاح.</p></article>
+<article class="info-box"><h3>تصميم حسب طلب العميل</h3><span class="price">$12</span><p>تخصيص الألوان والتفاصيل حسب الاتفاق.</p></article>
+<article class="info-box"><h3>تصميم بتفاصيل إضافية</h3><span class="price">$15–20</span><p>بحسب صعوبة التصميم والتفاصيل.</p></article>
+</div><div class="info-grid">
+<article class="info-box"><h3>باقة 3 تصاميم</h3><span class="price">$25</span></article>
+<article class="info-box"><h3>باقة 5 تصاميم</h3><span class="price">$40</span></article>
+<article class="info-box"><h3>باقة 10 تصاميم</h3><span class="price">$75</span></article>
+</div><p>تعديل إضافي 3–5 دولارات، وطلب مستعجل بزيادة 5 دولارات حسب توفر الموعد.</p>
+<a class="cta" href="#order">جهّز طلبك</a></div></section>
+<section class="site-section" id="order"><div class="wrap order-layout">
+<div><span class="eyebrow">CUSTOM ORDER</span><h2>اطلب تصميمك</h2>
+<p>جهّز تفاصيل الطلب وانسخها، ثم أرسلها في تذكرة Discord الخاصة بالاستوديو.</p>
+<form class="order-form" id="orderForm">
+<label>اسم المركبة<input name="vehicle" required maxlength="100" placeholder="مثال McLaren Senna"></label>
+<label>نوع الطلب<select name="service"><option>تصميم من القوالب</option><option>تصميم حسب الطلب</option><option>تصميم بتفاصيل إضافية</option><option>باقة تصاميم</option></select></label>
+<label>الألوان المطلوبة<input name="colors" maxlength="150" placeholder="أحمر، أسود، فضي"></label>
+<label>التفاصيل<textarea name="details" maxlength="2000" placeholder="الشعارات، التوزيع، الموعد وأي مراجع"></textarea></label>
+<button class="cta" type="submit">إنشاء ملخص الطلب</button></form></div>
+<div class="info-box"><h3>ملخص الطلب</h3><p>يُجهّز الملخص على جهازك. أرفق صور المراجع بنفسك داخل التذكرة.</p>
+<textarea id="brief" class="brief" readonly aria-label="ملخص الطلب" placeholder="سيظهر ملخصك هنا"></textarea>
+<div class="actions"><button class="secondary" id="copyBrief" disabled>نسخ الملخص</button>
+<a class="cta" href="https://discord.com/channels/1584360467382538306/1584364311806083103" target="_blank" rel="noopener noreferrer">فتح Discord ↗</a></div>
+<div class="status" id="copyStatus" role="status"></div></div>
+</div></section>
+<section class="site-section faq" id="faq"><div class="wrap"><span class="eyebrow">FAQ</span><h2>الأسئلة الشائعة</h2>
+<details><summary>كيف أطلب ليفري؟</summary><p>جهّز ملخص الطلب وافتح تذكرة في Discord، ثم أرسل اسم المركبة والألوان والمراجع.</p></details>
+<details><summary>هل يمكن طلب تعديلات؟</summary><p>نعم، تُحدد تكلفة التعديلات الإضافية حسب التفاصيل والاتفاق قبل التنفيذ.</p></details>
+<details><summary>متى أستلم التصميم؟</summary><p>يُتفق على موعد التسليم مع الاستوديو بعد مراجعة حجم العمل.</p></details>
+<details><summary>هل يمكن إعادة بيع التصميم؟</summary><p>إعادة البيع تتطلب إذنًا من الاستوديو. اتفق على حقوق الاستخدام قبل البدء.</p></details>
+</div></section>
+<footer><div class="wrap"><strong>BELLA CUSTOMS</strong><span>FiveM Livery Studio</span></div></footer>
+<dialog id="detail"><div class="modal-head"><h2 id="detailTitle"></h2><button class="secondary" id="close" aria-label="إغلاق">إغلاق ×</button></div><img class="modal-img" id="detailImg" alt=""><div class="tabs" id="tabs"></div></dialog>
+<script>
+const projects={
+senna:{name:'McLaren Senna',views:[['الخامة','9f66c8e0fba82ecc083d.png'],['دليل التوزيع','b347d3af82dbf8e8d9dc.png']]},
+massacro:{name:'Massacro',views:[['معاينة جانبية','2629cc7ff754f93c81f2.png'],['خامة UV','9aebe6dbf5c2fc897cbe.png']]}
+};
+const dialog=document.querySelector('#detail'), img=document.querySelector('#detailImg'), tabs=document.querySelector('#tabs');
+function showView(project,i){const v=project.views[i];img.src=v[1];img.alt=project.name+' — '+v[0];[...tabs.children].forEach((b,n)=>{b.classList.toggle('active',n===i);b.setAttribute('aria-pressed',String(n===i))})}
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{const p=projects[b.dataset.open];document.querySelector('#detailTitle').textContent=p.name;tabs.replaceChildren();p.views.forEach((v,i)=>{const t=document.createElement('button');t.className='secondary';t.textContent=v[0];t.addEventListener('click',()=>showView(p,i));tabs.append(t)});showView(p,0);dialog.showModal()}));
+document.querySelector('#close').onclick=()=>dialog.close();dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{let n=0;document.querySelectorAll('[data-filter]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});document.querySelectorAll('[data-project]').forEach(c=>{c.hidden=b.dataset.filter!=='all'&&b.dataset.filter!==c.dataset.project;if(!c.hidden)n++});document.querySelector('#count').textContent=n===2?'مشروعان في المعرض':'مشروع واحد في المعرض'}));
+
+const search = document.querySelector('#projectSearch');
+function applySearch(){
+  const q=search.value.trim().toLowerCase();
+  const filter=document.querySelector('[data-filter].active').dataset.filter;
+  let n=0;
+  document.querySelectorAll('[data-project]').forEach(card=>{
+    card.hidden=(filter!=='all' && card.dataset.project!==filter) || !card.textContent.toLowerCase().includes(q);
+    if(!card.hidden)n++;
+  });
+  document.querySelector('#count').textContent='عدد المشاريع المعروضة '+n;
+  document.querySelector('#emptySearch').hidden=n!==0;
+}
+search.addEventListener('input',applySearch);
+document.querySelector('#orderForm').addEventListener('input',()=>{
+  document.querySelector('#brief').value='';
+  document.querySelector('#copyBrief').disabled=true;
+  document.querySelector('#copyStatus').textContent='أنشئ ملخصًا جديدًا بعد تعديل التفاصيل.';
+});
+document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',applySearch));
+document.querySelector('#orderForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=new FormData(e.currentTarget);
+  document.querySelector('#brief').value=['طلب تصميم BELLA CUSTOMS','المركبة: '+f.get('vehicle'),'النوع: '+f.get('service'),'الألوان: '+(f.get('colors')||'غير محددة'),'التفاصيل: '+(f.get('details')||'تُحدد لاحقًا')].join('\n');
+  document.querySelector('#copyBrief').disabled=false;
+  document.querySelector('#copyStatus').textContent='الملخص جاهز للنسخ.';
+});
+document.querySelector('#copyBrief').addEventListener('click',async()=>{
+  const b=document.querySelector('#brief'), status=document.querySelector('#copyStatus');
+  try {await navigator.clipboard.writeText(b.value);status.textContent='تم نسخ الملخص.'}
+  catch {b.focus();b.select();status.textContent='حدد الملخص وانسخه باستخدام Ctrl+C.'}
+});
+</script></body></html>
